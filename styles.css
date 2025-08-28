@@ -1,0 +1,189 @@
+
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Prevent font size inflation */
+html {
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+
+/* Remove default margin in favour of better control in authored CSS */
+body, h1, h2, h3, h4, p,
+figure, blockquote, dl, dd {
+  margin-block-end: 0;
+}
+
+/* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+ul[role='list'],
+ol[role='list'] {
+  list-style: none;
+}
+
+/* Set core body defaults */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+/* Set shorter line heights on headings and interactive elements */
+h1, h2, h3, h4,
+button, input, label {
+  line-height: 1.1;
+}
+
+/* Balance text wrapping on headings */
+h1, h2,
+h3, h4 {
+  text-wrap: balance;
+}
+
+/* A elements that don't have a class get default styles */
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+  color: currentColor;
+}
+
+/* Make images easier to work with */
+img,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+/* Inherit fonts for inputs and buttons */
+input, button,
+textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Make sure textareas without a rows attribute are not tiny */
+textarea:not([rows]) {
+  min-height: 10em;
+}
+
+/* Anything that has been anchored to should have extra scroll margin */
+:target {
+  scroll-margin-block: 5ex;
+}
+
+/* MY STYLE HERE */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: hsl(257, 40%, 49%);
+    background-image: url(/images/bg-desktop.svg);
+    display: grid;
+    grid-template-columns: auto;
+}
+
+h1,
+p {
+    color: #fdfef8;
+}
+
+h1 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 35px;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+
+p {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 400;
+}
+
+a{
+    text-decoration: none;
+}
+
+button {
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 400;
+    color: hsl(257, 40%, 49%);
+}
+
+header{
+    margin: 20px;
+}
+
+.huddle-logo{
+    width: 15%;
+    height: auto;
+    margin-bottom: 2em;
+}
+
+main{
+    margin: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.text{
+    width: 40%;
+}
+
+.register{
+    display: inline-block;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+    margin: 10px;
+    margin-top: 15px;
+    padding: 10px 50px;
+    background-color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 15px;
+    font-family: 'Open Sans', sans-serif;
+    font-weight: 400;
+    color: hsl(257, 40%, 49%);
+    cursor: pointer;
+}
+
+.register:hover,
+.register:focus{
+    background-color: hsl(300, 69%, 71%);
+    color: white;
+}
+
+.register:active{
+    background-color: hsl(300, 70%, 51%);
+    color: white;
+}
+
+.social-container {
+  position: relative; /* This is required for absolute positioning to work inside */
+  height: 10vh; /* or any height you want */
+  background: transparent;
+}
+
+section.social-buttons{
+    margin: 10px 40px;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+.social-buttons svg {
+    color: white;
+}
+
+.social-buttons 
+svg:hover,
+svg:focus{
+    color: hsl(300, 69%, 71%);
+}
+
+.social-buttons svg:active{
+    color: hsl(300, 70%, 51%);
+}
